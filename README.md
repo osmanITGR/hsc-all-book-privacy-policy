@@ -2,4 +2,6 @@
 
 Privacy policy for the Android app **HSC All Book - এইচএসসি ই-বুক** (`com.osmanit.bookreader`) by OsmanIT.
 
-Live page: https://osmanitgr.github.io/hsc-all-book-privacy-policy/
+Privacy policy: https://osmanitgr.github.io/hsc-all-book-privacy-policy/
+
+Terms & Conditions: https://osmanitgr.github.io/hsc-all-book-privacy-policy/terms.html
