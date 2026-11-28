@@ -1,7 +1,4 @@
-# HSC All Book — Privacy Policy
+# Moved
 
-Privacy policy for the Android app **HSC All Book - এইচএসসি ই-বুক** (`com.osmanit.hscallbook`) by OsmanIT.
-
-Privacy policy: https://osmanitgr.github.io/hsc-all-book-privacy-policy/
-
-Terms & Conditions: https://osmanitgr.github.io/hsc-all-book-privacy-policy/terms.html
+The privacy policy and terms of **HSC All Book** (`com.osmanit.hscallbook`) now live at
+https://mdm652967-mahafuz.github.io/ . The pages in this repository only redirect there.
